@@ -1,0 +1,5 @@
+git checkout -b sprint-1
+mkdir sprint-1
+git add .
+git commit -m "Sprint 1: configuración inicial"
+git push origin sprint-1
